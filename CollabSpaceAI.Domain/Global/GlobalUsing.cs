@@ -1,0 +1,9 @@
+﻿global using CollabSpaceAI.Domain.Entities.Chat;
+global using CollabSpaceAI.Domain.Entities.File;
+global using CollabSpaceAI.Domain.Entities.Logs;
+global using CollabSpaceAI.Domain.Entities.Meetings;
+global using CollabSpaceAI.Domain.Entities.Projects;
+global using CollabSpaceAI.Domain.Entities.Teams;
+global using CollabSpaceAI.Domain.Enums;
+global using CollabSpaceAI.Domain.Entities.Base;
+global using CollabSpaceAI.Domain.Entities.App;
