@@ -37,7 +37,9 @@ Educational team project developed to gain practical experience in backend devel
 
 [GitHub](https://github.com/AbdalmajeedAlbaihasi) | [LinkedIn](https://www.linkedin.com/in/abdalmajeed-albaihasi/)
 
+[Live API Demo & Documentation (Swagger UI):](https://lnkd.in/eCS4-Cp8)
 
+https://lnkd.in/eN8SBWsf
 <img width="1366" height="768" alt="Screenshot (637)" src="https://github.com/user-attachments/assets/14919a84-9c23-4217-b1d8-f32827b917f0" />
 <img width="1366" height="768" alt="Screenshot (636)" src="https://github.com/user-attachments/assets/b7aca60e-d2e4-4750-848c-15ce672d8bb9" />
 <img width="1366" height="768" alt="Screenshot (640)" src="https://github.com/user-attachments/assets/e0469fc1-2ca8-44b9-887b-aef8c0966d6f" />
