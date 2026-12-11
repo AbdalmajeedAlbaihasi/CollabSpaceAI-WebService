@@ -35,7 +35,10 @@ Educational team project developed to gain practical experience in backend devel
 
 **Abdalmajeed Al-Baihasi** — Junior .NET Backend Developer
 
-[GitHub](https://github.com/AbdalmajeedAlbaihasi) | [LinkedIn](https://www.linkedin.com/in/abdalmajeed-albaihasi/)<img width="1366" height="768" alt="Screenshot (637)" src="https://github.com/user-attachments/assets/14919a84-9c23-4217-b1d8-f32827b917f0" />
+[GitHub](https://github.com/AbdalmajeedAlbaihasi) | [LinkedIn](https://www.linkedin.com/in/abdalmajeed-albaihasi/)
+
+
+<img width="1366" height="768" alt="Screenshot (637)" src="https://github.com/user-attachments/assets/14919a84-9c23-4217-b1d8-f32827b917f0" />
 <img width="1366" height="768" alt="Screenshot (636)" src="https://github.com/user-attachments/assets/b7aca60e-d2e4-4750-848c-15ce672d8bb9" />
 <img width="1366" height="768" alt="Screenshot (640)" src="https://github.com/user-attachments/assets/e0469fc1-2ca8-44b9-887b-aef8c0966d6f" />
 <img width="1366" height="768" alt="Screenshot (639)" src="https://github.com/user-attachments/assets/4ec071f7-27f1-4e25-b7ac-715f365b0394" />
